@@ -1,1 +1,1 @@
-Mediawrite este o agenție ce are în centrul atenției omul si relația acestuia cu contentul / conținutul digital. Singulară prin abordare și specializată prin experiență, Media❤``````rite este prima agenție de content / conținut digital din România.
+Mediawrite este o agenție ce are în centrul atenției omul si relația acestuia cu contentul / conținutul digital. Singulară prin abordare și specializată prin experiență, Media❤rite este prima agenție de content / conținut digital din România.
